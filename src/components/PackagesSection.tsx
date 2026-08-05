@@ -1,14 +1,15 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { PACKAGES_DATA, MENU_ITEMS_CATALOG } from '../data/marqueeData';
-import { Check, Star, Sparkles, ChefHat, Plus, ShoppingBag, Calculator, MessageSquare, ArrowRight } from 'lucide-react';
+import { Check, Star, Sparkles, ChefHat, Plus, ShoppingBag, Calculator, MessageSquare, ArrowRight, FileText } from 'lucide-react';
+import { OfficialRateCard } from './OfficialRateCard';
 
 interface PackagesSectionProps {
   onSelectPackageBooking: (pkgName: string, calculatedPricePerHead?: number, selectedDishes?: string[]) => void;
 }
 
 export const PackagesSection: React.FC<PackagesSectionProps> = ({ onSelectPackageBooking }) => {
-  const [activeMode, setActiveMode] = useState<'packages' | 'customizer'>('packages');
+  const [activeMode, setActiveMode] = useState<'rate-card' | 'packages' | 'customizer'>('rate-card');
   
   // Custom Menu Builder state
   const [customGuests, setCustomGuests] = useState<number>(350);
@@ -29,7 +30,7 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({ onSelectPackag
 
   const basePricePerHead = 1200; // Venue base rent & setup cost
   const customDishes = MENU_ITEMS_CATALOG.filter(item => selectedDishIds.includes(item.id));
-  const customDishCost = customDishes.reduce((sum, item) => sum + item.priceDeltaPkr, 0);
+  const customDishCost = customDishes.reduce((sum, item) => sum + (typeof item.priceDeltaPkr === 'number' ? item.priceDeltaPkr : 0), 0);
   const calculatedPerHead = basePricePerHead + customDishCost;
   const calculatedTotalPkr = calculatedPerHead * customGuests;
 
@@ -59,35 +60,63 @@ export const PackagesSection: React.FC<PackagesSectionProps> = ({ onSelectPackag
 
         {/* View Switcher Tabs */}
         <div className="mt-8 flex justify-center">
-          <div className="glass-pill p-1.5 rounded-xl inline-flex gap-2">
+          <div className="glass-pill p-1.5 rounded-xl flex flex-wrap justify-center gap-2 max-w-full">
+            <motion.button
+              whileTap={{ scale: 0.96 }}
+              onClick={() => setActiveMode('rate-card')}
+              className={`px-4 sm:px-5 py-2 rounded-lg font-medium text-xs sm:text-sm transition-all cursor-pointer flex items-center gap-2 ${
+                activeMode === 'rate-card'
+                  ? 'glass-button-gold text-slate-950 font-bold shadow-md'
+                  : 'text-slate-300 hover:text-white'
+              }`}
+            >
+              <FileText className="w-4 h-4 text-amber-400" />
+              <span>Official Rate List Card (اصلی ریٹ لسٹ)</span>
+            </motion.button>
             <motion.button
               whileTap={{ scale: 0.96 }}
               onClick={() => setActiveMode('packages')}
-              className={`px-5 py-2 rounded-lg font-medium text-sm transition-all cursor-pointer flex items-center gap-2 ${
+              className={`px-4 sm:px-5 py-2 rounded-lg font-medium text-xs sm:text-sm transition-all cursor-pointer flex items-center gap-2 ${
                 activeMode === 'packages'
                   ? 'glass-button-gold text-slate-950 font-bold shadow-md'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
               <Star className="w-4 h-4" />
-              Standard Packages
+              <span>Package Cards (Options 1-4)</span>
             </motion.button>
             <motion.button
               whileTap={{ scale: 0.96 }}
               onClick={() => setActiveMode('customizer')}
-              className={`px-5 py-2 rounded-lg font-medium text-sm transition-all cursor-pointer flex items-center gap-2 ${
+              className={`px-4 sm:px-5 py-2 rounded-lg font-medium text-xs sm:text-sm transition-all cursor-pointer flex items-center gap-2 ${
                 activeMode === 'customizer'
                   ? 'glass-button-gold text-slate-950 font-bold shadow-md'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
               <Calculator className="w-4 h-4" />
-              Build Custom Menu
+              <span>Build Custom Menu</span>
             </motion.button>
           </div>
         </div>
 
         <AnimatePresence mode="wait">
+          {/* MODE 0: OFFICIAL RATE CARD VIEW */}
+          {activeMode === 'rate-card' && (
+            <motion.div
+              key="official-rate-card"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.4 }}
+              className="mt-12"
+            >
+              <OfficialRateCard
+                onSelectOption={(optionName, pricePerHead) => onSelectPackageBooking(optionName, pricePerHead)}
+              />
+            </motion.div>
+          )}
+
           {/* MODE 1: STANDARD PACKAGES GRID */}
           {activeMode === 'packages' && (
             <motion.div

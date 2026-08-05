@@ -64,113 +64,206 @@ export const HALLS_DATA: HallInfo[] = [
   }
 ];
 
+export const OFFICIAL_TERMS = [
+  "Confirmed guest count will be charged. Any extra guests attending will be charged on a per-head basis.",
+  "50% Advance payment required at the time of booking, and remaining 50% balance must be settled before the function starts.",
+  "In case of event cancellation, advance payment will NOT be refunded under any circumstances.",
+  "Children aged 5 to 10 years will be charged at Half Rate; children above 10 years are charged at Full Rate.",
+  "Official Shift Timings: Lunch: 1:00 PM to 4:00 PM | Dinner: 7:00 PM to 10:00 PM.",
+  "Outside decoration vendors & DJ sound systems are strictly NOT allowed inside the marquee.",
+  "Vehicle parking inside/outside venue premises is at your own risk.",
+  "Fireworks & pyrotechnics are strictly prohibited within or outside the marquee premises.",
+  "Management is not responsible for any personal loss (e.g., mobile phones, purses, jewelry or valuables).",
+  "Booking is only officially confirmed after depositing the advance payment; verbal holds are not valid."
+];
+
+export const OFFICIAL_SWEETS_OPTIONS = [
+  { en: "Fruit Custard", ur: "فروٹ کسٹرڈ" },
+  { en: "Kheer", ur: "کھیر" },
+  { en: "Badami Firni", ur: "بادامی فرنی" },
+  { en: "Ice Cream", ur: "آئس کریم" },
+  { en: "Gulab Jamun", ur: "گلاب جامن" },
+  { en: "Mutanjan", ur: "متنجن" },
+  { en: "Zarda", ur: "زردہ" }
+];
+
 export const PACKAGES_DATA: PackagePlan[] = [
   {
-    id: "silver-classic",
-    name: "Silver Classic",
-    tagline: "Essential elegance for memorable family gatherings",
-    pricePerHeadPkr: 2200,
-    color: "border-slate-300 bg-slate-50/80 text-slate-900",
+    id: "option-1",
+    optionNumber: "Option #1",
+    name: "Chicken Banquet Option #1",
+    urduName: "آپشن نمبر 1 (چکن مینو)",
+    tagline: "Popular economy banquet setup with authentic Chicken Qorma / Karahi",
+    pricePerHeadPkr: 2000,
+    color: "border-slate-300 bg-slate-900/90 text-slate-100",
     items: [
-      "Chicken Pulao / Chicken Biryani",
-      "Chicken Qorma / Karahi",
-      "Mixed Vegetable or Chana Curry",
-      "Fresh Tandoori Naan & Roti",
-      "Shahi Kheer / Firni",
-      "Mint Raita & Fresh Salad Bar",
-      "Cold Drinks & Mineral Water"
+      "Chicken Qorma / Chicken Karahi (چکن قورمہ / چکن کڑاہی)",
+      "Chicken Biryani / Chicken Pulao (چکن بریانی / چکن پلاؤ)",
+      "Fresh Green Salad Bar (فریش سلاد)",
+      "Special Mint Raita (رائتہ)",
+      "Tandoori Naan, Paratha & Roti (نان، پراٹھا، روٹی)",
+      "Choice of 1 Sweet Dessert (کوئی ایک سویٹس)",
+      "Cold Drinks 250ml (کولڈ ڈرنک)"
+    ],
+    urduItems: [
+      "چکن قورمہ / چکن کڑاہی",
+      "چکن بریانی / چکن پلاؤ",
+      "فریش سلاد",
+      "رائتہ",
+      "نان، پراٹھا، روٹی",
+      "سویٹس (کوئی ایک)",
+      "کولڈ ڈرنک"
     ],
     includedServices: [
-      "Standard Hall Carpet Layout",
+      "Standard Carpeted Hall Layout",
       "Round Table Seating & Linens",
-      "Basic Stage & Lighting Setup",
-      "Complimentary Crockery & Cutlery",
-      "Service Waiters & Supervisors"
+      "Royal Stage Backdrop Setup",
+      "Service Waiters & Supervisors",
+      "Generators Backup Power"
     ]
   },
   {
-    id: "gold-imperial",
-    name: "Gold Imperial",
-    tagline: "Our most popular choice for grand Baraat & Valima events",
-    pricePerHeadPkr: 3200,
+    id: "option-2",
+    optionNumber: "Option #2",
+    name: "Beef Special Option #2",
+    urduName: "آپشن نمبر 2 (بیف مینو)",
+    tagline: "Rich & flavorful Beef Qorma or Beef Karahi with chicken biryani",
+    pricePerHeadPkr: 2400,
     featured: true,
-    color: "border-amber-400 bg-gradient-to-b from-amber-50/90 to-yellow-50/90 text-amber-950",
+    color: "border-amber-400 bg-slate-900/90 text-amber-100",
     items: [
-      "Special Mutton Biryani / Chicken Dumpukht",
-      "Desi Ghee Mutton Karahi",
-      "Live Barbecue Chicken Seekh Kabab",
-      "Peshawari Roghani Naan & Garlic Roti",
-      "Warm Gulab Jamun with Ice Cream",
-      "Cold Bar: Soft Drinks & Mineral Water",
-      "Special Kashmiri Chai / Green Tea Station"
+      "Beef Qorma / Beef Karahi (بیف قورمہ / بیف کڑاہی)",
+      "Chicken Biryani / Chicken Pulao (چکن بریانی / چکن پلاؤ)",
+      "Fresh Green Salad Bar (فریش سلاد)",
+      "Special Mint Raita (رائتہ)",
+      "Tandoori Naan, Paratha & Roti (نان، پراٹھا، روٹی)",
+      "Choice of 1 Sweet Dessert (کوئی ایک سویٹس)",
+      "Cold Drinks 250ml (کولڈ ڈرنک)"
+    ],
+    urduItems: [
+      "بیف قورمہ / بیف کڑاہی",
+      "چکن بریانی / چکن پلاؤ",
+      "فریش سلاد",
+      "رائتہ",
+      "نان، پراٹھا، روٹی",
+      "سویٹس (کوئی ایک)",
+      "کولڈ ڈرنک"
     ],
     includedServices: [
-      "Premium Floral Stage Backdrop & Sofa",
-      "Gold Chiavari Chairs with Satin Bows",
-      "Crystal Chandelier Ambiance Illumination",
-      "Red Carpet Entrance Corridor",
-      "Private VIP Bridal Suite Access",
+      "Premium Floral Stage & Sofas",
+      "Crystal Chandelier Ambiance",
+      "Chiavari Seating Arrangement",
+      "Bridal Suite Access",
       "Valet Parking Assistance"
     ]
   },
   {
-    id: "platinum-royal",
-    name: "Platinum Royal",
-    tagline: "The ultimate 5-star royal banquet experience with live cooking stations",
-    pricePerHeadPkr: 4500,
-    color: "border-emerald-600 bg-gradient-to-b from-emerald-50/90 to-teal-50/90 text-emerald-950",
+    id: "option-3",
+    optionNumber: "Option #3",
+    name: "Mutton Royal Option #3",
+    urduName: "آپشن نمبر 3 (مٹن مینو)",
+    tagline: "Grand traditional wedding feast featuring tender Mutton Qorma or Karahi",
+    pricePerHeadPkr: 3800,
+    color: "border-yellow-500 bg-slate-900/90 text-yellow-100",
     items: [
-      "Royal Special Mutton Dum Biryani",
-      "Lahori Mutton Champ Karahi",
-      "Live Barbecue: Mutton Kabab + Chicken Boti",
-      "Crispy Fish Finger Starter with Tartar Dip",
-      "Assorted Roghani, Kalonji & Till Naan",
-      "Shahi Tukda & Warm Gulab Jamun",
-      "Exotic Fruit Salad & Ice Cream Counter",
-      "Kashmiri Chai & Green Tea Bar"
+      "Mutton Qorma / Mutton Karahi (مٹن قورمہ / مٹن کڑاہی)",
+      "Chicken Biryani / Chicken Pulao (چکن بریانی / چکن پلاؤ)",
+      "Fresh Green Salad Bar (فریش سلاد)",
+      "Special Mint Raita (رائتہ)",
+      "Tandoori Naan, Paratha & Roti (نان، پراٹھا، روٹی)",
+      "Choice of 1 Sweet Dessert (کوئی ایک سویٹس)",
+      "Cold Drinks 250ml (کولڈ ڈرنک)"
+    ],
+    urduItems: [
+      "مٹن قورمہ / مٹن کڑاہی",
+      "چکن بریانی / چکن پلاؤ",
+      "فریش سلاد",
+      "رائتہ",
+      "نان، پراٹھا، روٹی",
+      "سویٹس (کوئی ایک)",
+      "کولڈ ڈرنک"
     ],
     includedServices: [
-      "Custom Grand Stage & Floral Entrance Archway",
-      "Cold Fire Entry Sparks & Flower Shower Cannon",
-      "4K Ultra-HD LED Stage Screen Display",
-      "Dedicated Event Coordinator & Supervisor Team",
-      "Bridal Suite with Refreshment Tray",
-      "Complete Valet Parking & Backup Generator Power"
+      "VIP Grand Floral Backdrop Stage",
+      "4K Ultra HD LED Wall Backdrop",
+      "Red Carpet Entrance Runway",
+      "Executive Buffet Counter Layout",
+      "Full Generator Power Backup"
+    ]
+  },
+  {
+    id: "option-4",
+    optionNumber: "Option #4",
+    name: "Mutton Kunna Grand Option #4",
+    urduName: "آپشن نمبر 4 (مٹن کنہ سپیشل)",
+    tagline: "The ultimate 5-star royal banquet with signature slow-cooked Mutton Kunna",
+    pricePerHeadPkr: 4000,
+    color: "border-emerald-500 bg-slate-900/90 text-emerald-100",
+    items: [
+      "Special Mutton Kunna (مٹن کنہ)",
+      "Chicken Biryani / Chicken Pulao (چکن بریانی / چکن پلاؤ)",
+      "Fresh Green Salad Bar (فریش سلاد)",
+      "Special Mint Raita (رائتہ)",
+      "Tandoori Naan, Paratha & Roti (نان، پراٹھا، روٹی)",
+      "Choice of 1 Sweet Dessert (کوئی ایک سویٹس)",
+      "Cold Drinks 250ml (کولڈ ڈرنک)"
+    ],
+    urduItems: [
+      "مٹن کنہ",
+      "چکن بریانی / چکن پلاؤ",
+      "فریش سلاد",
+      "رائتہ",
+      "نان، پراٹھا، روٹی",
+      "سویٹس (کوئی ایک)",
+      "کولڈ ڈرنک"
+    ],
+    includedServices: [
+      "Master Class Royal Setup & Decor",
+      "Dedicated Floor Managers & Head Chefs",
+      "Cold Fire Entry Sparks Entrance",
+      "VIP Bridal Lounge Refreshments",
+      "Uninterrupted Heavy Generator HVAC"
     ]
   }
 ];
 
 export const MENU_ITEMS_CATALOG: MenuItem[] = [
-  // Starters
-  { id: 's1', category: 'Starter', name: 'Chicken Tempura Finger with Dip', description: 'Crispy fried chicken fillets served with garlic mayo', priceDeltaPkr: 250, isPopular: true },
-  { id: 's2', category: 'Starter', name: 'Chicken Corn Soup', description: 'Classic warm thick soup served with crackers', priceDeltaPkr: 180 },
-  { id: 's3', category: 'Starter', name: 'Mini Fish Boti', description: 'Marinated fried Rahu fish bites with mint dip', priceDeltaPkr: 350 },
+  // Beverages & Drinks (مشروبات)
+  { id: 'b-1', category: 'Beverages', name: 'Mineral Water 1.5L / 500ml', urduName: 'منرل واٹر', description: 'Chilled nestle mineral water bottles', priceDeltaPkr: 120 },
+  { id: 'b-2', category: 'Beverages', name: 'Cold Drinks 1.5L / 250ml', urduName: 'کولڈ ڈرنک', description: 'Coca Cola, Pepsi, 7up, Sprite, Fanta', priceDeltaPkr: 250, isPopular: true },
+  { id: 'b-3', category: 'Beverages', name: 'Tin Pack Soft Drink', urduName: 'ٹین پیک', description: 'Chilled canned carbonated soft drink', priceDeltaPkr: 140 },
+  { id: 'b-4', category: 'Beverages', name: 'Nestle Juice Packets', urduName: 'نیسلے جوس', description: 'Assorted fruit juices (Mango, Orange, Guava)', priceDeltaPkr: 200 },
+  { id: 'b-5', category: 'Beverages', name: 'Special Kashmiri Pink Chai', urduName: 'کشمیری چائے', description: 'Aromatic tea served with crushed pistachios & almonds', priceDeltaPkr: 150, isPopular: true },
+  { id: 'b-6', category: 'Beverages', name: 'Hot & Sour Soup', urduName: 'ہاٹ اینڈ سار سوپ', description: 'Warm thick soup served with crackers', priceDeltaPkr: 200 },
 
-  // Main Course
-  { id: 'm1', category: 'Main Course', name: 'Special Mutton Dum Biryani', description: 'Aromatic basmati rice cooked with tender mutton chunks and spices', priceDeltaPkr: 600, isPopular: true },
-  { id: 'm2', category: 'Main Course', name: 'Chicken Degi Biryani', description: 'Authentic Lahori style spiced chicken biryani', priceDeltaPkr: 350 },
-  { id: 'm3', category: 'Main Course', name: 'Desi Ghee Mutton Karahi', description: 'Fresh mutton cooked in pure desi ghee with ginger and green chilies', priceDeltaPkr: 750, isPopular: true },
-  { id: 'm4', category: 'Main Course', name: 'Chicken White Qorma', description: 'Creamy cashew and almond gravy with tender chicken', priceDeltaPkr: 380 },
-  { id: 'm5', category: 'Main Course', name: 'Palak Paneer / Dal Makhani', description: 'Rich vegetarian dish options for special guests', priceDeltaPkr: 200 },
+  // Chicken Starters & BBQ (چکن اشیاء)
+  { id: 'c-1', category: 'BBQ Station', name: 'Chicken Pakora', urduName: 'چکن پکوڑہ', description: 'Crispy deep fried spiced chicken pakoras', priceDeltaPkr: 300 },
+  { id: 'c-2', category: 'BBQ Station', name: 'Live Chicken Steak Station', urduName: 'چکن سٹیک (لائیو)', description: 'Sizzling chicken steak cooked live on hot grill', priceDeltaPkr: 400, isPopular: true },
+  { id: 'c-3', category: 'Main Course', name: 'Chicken Steam Roast', urduName: 'چکن سٹیم روسٹ', description: 'Whole spiced steamed chicken roast', priceDeltaPkr: 350 },
+  { id: 'c-4', category: 'BBQ Station', name: 'Chicken Seekh Kabab', urduName: 'چکن سیخ کباب', description: 'Juicy spiced minced chicken kababs grilled on charcoal', priceDeltaPkr: 300, isPopular: true },
+  { id: 'c-5', category: 'BBQ Station', name: 'Chicken Reshmi Kabab', urduName: 'چکن ریشمی کباب', description: 'Soft creamy chicken kababs', priceDeltaPkr: 300 },
+  { id: 'c-6', category: 'BBQ Station', name: 'Chicken Rajasthani Boti', urduName: 'چکن راجستھانی بوٹی', description: 'Spicy marinated tender chicken tikka', priceDeltaPkr: 300 },
+  { id: 'c-7', category: 'BBQ Station', name: 'Chicken Malai Boti', urduName: 'چکن ملائی بوٹی', description: 'Creamy cashew marinated chicken BBQ', priceDeltaPkr: 300, isPopular: true },
+  { id: 'c-8', category: 'BBQ Station', name: 'Chicken Patakha Fry', urduName: 'چکن پٹاخہ فرائی', description: 'Fiery spiced fried chicken pieces', priceDeltaPkr: 350 },
+  { id: 'c-9', category: 'BBQ Station', name: 'Chicken Tikka Boti', urduName: 'چکن تکہ بوٹی', description: 'Traditional charcoal grilled chicken boti', priceDeltaPkr: 300 },
 
-  // BBQ Station
-  { id: 'b1', category: 'BBQ Station', name: 'Chicken Seekh Kabab (Live)', description: 'Juicy spiced minced chicken kababs grilled live', priceDeltaPkr: 300, isPopular: true },
-  { id: 'b2', category: 'BBQ Station', name: 'Mutton Seekh Kabab (Live)', description: 'Mouthwatering mutton kababs charcoal grilled', priceDeltaPkr: 500 },
-  { id: 'b3', category: 'BBQ Station', name: 'Malai Boti', description: 'Tender creamy chicken tikka boti', priceDeltaPkr: 350 },
+  // International & Continental Chicken
+  { id: 'c-10', category: 'Main Course', name: 'Chicken Afghani Boti', urduName: 'چکن افغانی بوٹی', description: 'Mild aromatic Afghani style chicken boti', priceDeltaPkr: 300 },
+  { id: 'c-11', category: 'Starter', name: 'Thai Sweet Chili Chicken', urduName: 'تھائی سویٹ چلی چکن', description: 'Crispy chicken tossed in sweet chili sauce', priceDeltaPkr: 150 },
+  { id: 'c-12', category: 'Main Course', name: 'Chicken Black Pepper', urduName: 'چکن بلیک پیپر', description: 'Wok tossed chicken in freshly ground black pepper sauce', priceDeltaPkr: 150 },
+  { id: 'c-13', category: 'Main Course', name: 'Chicken Manchurian', urduName: 'چکن منچورین', description: 'Indo-Chinese chicken in sweet & sour gravy', priceDeltaPkr: 150 },
 
-  // Breads
-  { id: 'br1', category: 'Breads', name: 'Roghani Naan', description: 'Sesame seed brushed soft naan', priceDeltaPkr: 50 },
-  { id: 'br2', category: 'Breads', name: 'Garlic Butter Naan', description: 'Infused with roasted garlic and butter', priceDeltaPkr: 70 },
-  { id: 'br3', category: 'Breads', name: 'Kalonji Tandoori Roti', description: 'Freshly baked whole wheat tandoori roti with black seeds', priceDeltaPkr: 30 },
+  // Grand Specialities & Roasts (سالم روسٹ و دیگر)
+  { id: 'gr-1', category: 'Starter', name: 'Crispy French Fries Live Station', urduName: 'فرینچ فرائز', description: 'Fresh potato fries with seasoning dips', priceDeltaPkr: 'At Actual' },
+  { id: 'gr-2', category: 'Starter', name: 'Jumbo Jhinga / Prawns Fry', urduName: 'جمبو جھینگا', description: 'Fresh jumbo prawns crispy fried with tartar sauce', priceDeltaPkr: 'At Actual' },
+  { id: 'gr-3', category: 'Main Course', name: 'Whole Bakra Roast (Whole Goat Roast)', urduName: 'سالم بکرا روسٹ', description: 'Complete roasted whole goat stuffed with pulao (Serves 40-50 guests)', priceDeltaPkr: 65000, isPopular: true },
+  { id: 'gr-4', category: 'Main Course', name: 'Special Mutton Roast Plate', urduName: 'مٹن روسٹ', description: 'Tender spiced roasted mutton leg pieces', priceDeltaPkr: 1800 },
 
-  // Dessert
-  { id: 'd1', category: 'Dessert', name: 'Hot Gulab Jamun with Ice Cream', description: 'Fresh warm gulab jamuns paired with vanilla ice cream', priceDeltaPkr: 250, isPopular: true },
-  { id: 'd2', category: 'Dessert', name: 'Shahi Kheer in Clay Pots', description: 'Traditional slow-cooked rice pudding topped with pistachios', priceDeltaPkr: 200 },
-  { id: 'd3', category: 'Dessert', name: 'Gajar Ka Halwa (Seasonal)', description: 'Warm carrot halwa rich in khoya and dry fruits', priceDeltaPkr: 280 },
-
-  // Beverages
-  { id: 'bev1', category: 'Beverages', name: 'Soft Drinks & Chilled Mineral Water', description: 'Unlimited Coca Cola / Pepsi / Sprite & Water', priceDeltaPkr: 150 },
-  { id: 'bev2', category: 'Beverages', name: 'Special Pink Kashmiri Chai', description: 'Aromatic tea served with crushed pistachios and almonds', priceDeltaPkr: 180, isPopular: true }
+  // Extra Sweets & Halwas (اضافی سویٹس و حلوہ جات)
+  { id: 'sw-1', category: 'Dessert', name: 'Doodh Dulari', urduName: 'دودھ دلاری', description: 'Rich milk dessert with multi-color cham cham & fruit cocktail', priceDeltaPkr: 150, isPopular: true },
+  { id: 'sw-2', category: 'Dessert', name: 'Special Gajar Ka Halwa', urduName: 'گاجر حلوہ', description: 'Warm carrot halwa enriched with khoya & nuts', priceDeltaPkr: 150 },
+  { id: 'sw-3', category: 'Dessert', name: 'Anday Ka Halwa', urduName: 'انڈے کا حلوہ', description: 'Traditional egg halwa cooked in desi ghee', priceDeltaPkr: 200 },
+  { id: 'sw-4', category: 'Dessert', name: 'Lab-e-Shireen', urduName: 'لب شیریں', description: 'Creamy custard jelly dessert with jelly cubes & pineapples', priceDeltaPkr: 150 }
 ];
 
 export const GALLERY_IMAGES: GalleryItem[] = [

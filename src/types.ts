@@ -16,19 +16,23 @@ export interface MenuItem {
   id: string;
   category: 'Starter' | 'Main Course' | 'BBQ Station' | 'Breads' | 'Dessert' | 'Beverages';
   name: string;
+  urduName?: string;
   description: string;
   isPopular?: boolean;
-  priceDeltaPkr: number;
+  priceDeltaPkr: number | 'At Actual';
 }
 
 export interface PackagePlan {
   id: string;
+  optionNumber: string;
   name: string;
+  urduName?: string;
   tagline: string;
   pricePerHeadPkr: number;
   featured?: boolean;
   color: string;
   items: string[];
+  urduItems?: string[];
   includedServices: string[];
 }
 
