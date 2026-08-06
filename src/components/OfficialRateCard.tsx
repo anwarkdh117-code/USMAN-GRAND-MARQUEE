@@ -29,7 +29,7 @@ export const OfficialRateCard: React.FC<OfficialRateCardProps> = ({ onSelectOpti
               Official Verified Marquee Rate Card
             </div>
             <h3 className="font-serif text-2xl sm:text-3xl font-extrabold text-amber-100">
-              Usman Grand Marque Faisalabad
+              Usman Grand Marquee Faisalabad
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm font-medium flex items-center justify-center md:justify-start gap-2">
               <span>📍 Millat Road, Khayaban E Kareem, Fsd.</span>

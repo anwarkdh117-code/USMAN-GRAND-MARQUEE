@@ -11,7 +11,7 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiPlanner }) => {
   return (
-    <section className="relative bg-slate-950 text-white min-h-[85vh] flex items-center overflow-hidden">
+    <section id="home" className="relative bg-slate-950 text-white min-h-[85vh] flex items-center overflow-hidden">
       {/* Background Hero Image with Elegant Overlay and slow scale animation */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <motion.img
@@ -120,7 +120,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenAiPlanner }) =>
           >
             {[
               { icon: Users, val: "1,200+", label: "Guest Capacity" },
-              { icon: Award, val: "2 Halls", label: "Grand & Executive" },
+              { icon: Award, val: "2 Halls", label: "Grand & Aesthetic" },
               { icon: Zap, val: "100%", label: "Generator Backup" },
               { icon: Star, val: "Valet", label: "300+ Cars Parking" }
             ].map((item, idx) => (

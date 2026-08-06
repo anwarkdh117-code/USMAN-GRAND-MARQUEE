@@ -1,6 +1,6 @@
 {
-  "name": "Usman Grand Marque",
-  "description": "Official website for Usman Grand Marque - Premium Event Marquee & Banquet Hall in Faisalabad, Pakistan. Features luxury hall tours, catering menu customizer, AI event planner, date availability check, and instant booking quotes.",
+  "name": "Usman Grand Marquee",
+  "description": "Official website for Usman Grand Marquee - Premium Event Marquee & Banquet Hall in Faisalabad, Pakistan. Features luxury hall tours, catering menu customizer, AI event planner, date availability check, and instant booking quotes.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

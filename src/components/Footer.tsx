@@ -45,7 +45,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPromptGuide, onOpenBooking
                 </div>
               </div>
               <span className="font-serif font-bold text-xl text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-yellow-400">
-                USMAN GRAND MARQUE
+                USMAN GRAND MARQUEE
               </span>
             </div>
 
@@ -142,7 +142,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPromptGuide, onOpenBooking
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-900 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            © {new Date().getFullYear()} Usman Grand Marque, Faisalabad, Pakistan. All Rights Reserved.
+            © {new Date().getFullYear()} Usman Grand Marquee, Faisalabad, Pakistan. All Rights Reserved.
           </div>
 
           <div className="flex items-center gap-4">

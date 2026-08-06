@@ -2,10 +2,11 @@ import { HallInfo, MenuItem, PackagePlan, GalleryItem, Testimonial } from '../ty
 
 import marqueeExteriorImg from '../assets/images/usman_marquee_hero_1785233348654.jpg';
 import marqueeInteriorImg from '../assets/images/marquee_interior_1785231144554.jpg';
+import aestheticHallImg from '../assets/images/aesthetic_hall_interior_1786010910001.jpg';
 import cateringBuffetImg from '../assets/images/catering_buffet_1785231161579.jpg';
 
 export const VENUE_DETAILS = {
-  name: "Usman Grand Marque",
+  name: "Usman Grand Marquee",
   tagline: "Faisalabad's Premier Luxury Event Marquee & Banquet Hall",
   address: "Millat Road, Millat Town, Khayaban E Kareem, Faisalabad, Punjab, Pakistan",
   plusCode: "F4M4+JG Faisalabad, Pakistan",
@@ -15,7 +16,7 @@ export const VENUE_DETAILS = {
   openingHours: "Open Daily · Closes 10:00 PM (Per Provincial Event Timings)",
   capacity: "Up to 1,200 Guests",
   parking: "Valet Parking for 300+ Vehicles",
-  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Usman+Grand+Marque+Millat+Road+Faisalabad",
+  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Usman+Grand+Marquee+Millat+Road+Faisalabad",
   instagramUrl: "https://www.instagram.com/usmangrandmarquee/",
   tiktokUrl: "https://www.tiktok.com/@usmangrandmarqueefsd",
   facebookUrl: "https://www.facebook.com/search/top?q=Usman%20Grand%20Marquee%20Millat%20Road%20Faisalabad"
@@ -24,7 +25,7 @@ export const VENUE_DETAILS = {
 export const HALLS_DATA: HallInfo[] = [
   {
     id: "hall-a",
-    name: "Grand Royal Marquee (Hall A)",
+    name: "Usman Grand Marquee (Hall A)",
     title: "Opulent Pillarless Grand Ballroom for Majestic Wedding Celebrations",
     capacity: "400 - 1,200 Guests",
     minGuests: 400,
@@ -44,7 +45,7 @@ export const HALLS_DATA: HallInfo[] = [
   },
   {
     id: "hall-b",
-    name: "Executive Crystal Hall (Hall B)",
+    name: "Aesthetic Hall (Hall B)",
     title: "Elegantly Designed Venue for Intimate Weddings, Mehndis & Corporate Galas",
     capacity: "150 - 500 Guests",
     minGuests: 150,
@@ -59,7 +60,7 @@ export const HALLS_DATA: HallInfo[] = [
       "Dedicated Entrance & VIP Parking Zone",
       "Full Climate Control & Uninterrupted Power"
     ],
-    image: marqueeInteriorImg,
+    image: aestheticHallImg,
     accentColor: "from-emerald-500 to-teal-700"
   }
 ];
@@ -272,7 +273,7 @@ export const GALLERY_IMAGES: GalleryItem[] = [
     title: "Royal Grand Hall Floral Stage",
     category: "Stage Decor",
     image: marqueeInteriorImg,
-    caption: "Magnificent red and white orchid stage decoration at Usman Grand Marque."
+    caption: "Magnificent red and white orchid stage decoration at Usman Grand Marquee."
   },
   {
     id: "g2",
@@ -306,11 +307,11 @@ export const GALLERY_IMAGES: GalleryItem[] = [
 
 export const FAQS = [
   {
-    question: "What is the maximum guest capacity at Usman Grand Marque?",
-    answer: "Usman Grand Marque features two main venues: Hall A (Grand Royal Marquee) accommodates up to 1,200 guests comfortably, while Hall B (Executive Crystal Hall) accommodates 150 to 500 guests."
+    question: "What is the maximum guest capacity at Usman Grand Marquee?",
+    answer: "Usman Grand Marquee features two main venues: Hall A (Usman Grand Marquee) accommodates up to 1,200 guests comfortably, while Hall B (Aesthetic Hall) accommodates 150 to 500 guests."
   },
   {
-    question: "Where is Usman Grand Marque located in Faisalabad?",
+    question: "Where is Usman Grand Marquee located in Faisalabad?",
     answer: "We are prime-located on Millat Road, Millat Town Khayaban E Kareem, Faisalabad, Pakistan (Plus Code: F4M4+JG Faisalabad). Easily accessible from all parts of Faisalabad with spacious parking."
   },
   {

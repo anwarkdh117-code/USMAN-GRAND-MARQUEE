@@ -72,7 +72,7 @@ export const AiPlannerSection: React.FC<AiPlannerSectionProps> = ({ onApplyAiPla
             Smart Event Cost & Menu Planner
           </h2>
           <p className="text-slate-300 text-base">
-            Get an instant custom consultation, budget estimation in PKR, hall recommendation, and tailored Pakistani banquet menu suggestions for your event at Usman Grand Marque.
+            Get an instant custom consultation, budget estimation in PKR, hall recommendation, and tailored Pakistani banquet menu suggestions for your event at Usman Grand Marquee.
           </p>
         </motion.div>
 

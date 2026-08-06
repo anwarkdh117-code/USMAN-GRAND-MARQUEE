@@ -105,7 +105,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
             <div className="border-b border-slate-800 pb-3 space-y-1">
               <div className="text-amber-400 font-bold text-xs uppercase tracking-wider flex items-center gap-1.5">
                 <Sparkles className="w-4 h-4" />
-                Usman Grand Marque Date Reservation
+                Usman Grand Marquee Date Reservation
               </div>
               <h3 className="font-serif text-2xl font-bold text-amber-200">
                 Book Event Date & Request Quote

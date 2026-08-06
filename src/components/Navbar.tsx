@@ -37,7 +37,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenPromptGuide
           </div>
           <div>
             <div className="font-serif font-bold text-lg sm:text-xl text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-300 to-amber-400 tracking-wide">
-              USMAN GRAND MARQUE
+              USMAN GRAND MARQUEE
             </div>
             <div className="text-[10px] uppercase tracking-widest text-amber-400/80 font-medium">
               Faisalabad · Millat Road
@@ -47,6 +47,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenPromptGuide
 
         {/* Desktop Nav Links */}
         <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="hover:text-amber-400 transition-colors cursor-pointer text-amber-300 font-semibold">
+            Home
+          </button>
           <button onClick={() => scrollTo('halls')} className="hover:text-amber-400 transition-colors cursor-pointer">
             Grand Halls
           </button>
@@ -83,7 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenPromptGuide
           <motion.a
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
-            href={`https://wa.me/${VENUE_DETAILS.whatsappNumber}?text=${encodeURIComponent('Assalam-o-Alaikum! I would like to inquire about event booking at Usman Grand Marque, Faisalabad.')}`}
+            href={`https://wa.me/${VENUE_DETAILS.whatsappNumber}?text=${encodeURIComponent('Assalam-o-Alaikum! I would like to inquire about event booking at Usman Grand Marquee, Faisalabad.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-medium text-sm px-3.5 py-2 rounded-lg transition-all shadow-md shadow-emerald-900/30"
@@ -124,6 +127,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenPromptGuide
             className="lg:hidden bg-slate-900 border-b border-amber-500/20 px-4 pt-3 pb-6 space-y-4 overflow-hidden"
           >
             <div className="flex flex-col space-y-3 text-base font-medium">
+              <button
+                onClick={() => { setMobileMenuOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+                className="text-left py-2 border-b border-slate-800 text-amber-300 font-semibold"
+              >
+                Home
+              </button>
               <button
                 onClick={() => scrollTo('halls')}
                 className="text-left py-2 border-b border-slate-800 text-slate-200 hover:text-amber-400"

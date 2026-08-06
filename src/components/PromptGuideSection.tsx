@@ -9,7 +9,7 @@ interface PromptGuideProps {
 export const PromptGuideSection: React.FC<PromptGuideProps> = ({ isOpen, onClose }) => {
   const [copied, setCopied] = useState(false);
 
-  const professionalPromptText = `Create a ultra-luxurious, modern, high-converting React + Tailwind CSS web application for "Usman Grand Marque", a premier wedding marquee and banquet hall located at Millat Road, Millat Town Khayaban E Kareem, Faisalabad, Pakistan (Phone: +92 325 7910222, Hours: Open daily until 10:00 PM).
+  const professionalPromptText = `Create a ultra-luxurious, modern, high-converting React + Tailwind CSS web application for "Usman Grand Marquee", a premier wedding marquee and banquet hall located at Millat Road, Millat Town Khayaban E Kareem, Faisalabad, Pakistan (Phone: +92 325 7910222, Hours: Open daily until 10:00 PM).
 
 Key Design & Aesthetic Standards:
 - Visual Theme: Royal Gold (#D97706 / #F59E0B), Emerald Green accents, Cream Ivory, and Deep Obsidian Dark Canvas. Use elegant serif typography for headings (Playfair / Cormorant / Cinzel style) with generous padding and crisp glassmorphic cards.
@@ -17,7 +17,7 @@ Key Design & Aesthetic Standards:
 
 Core Features & Functional Modules:
 1. Hero Banner: High-impact full-width marquee exterior image background, location tags ("Millat Rd, Faisalabad"), capacity counters (1,200+ Guests, 2 Grand Halls, 300+ Valet Parking, 100% Industrial Generator Backup), and CTA buttons to check date availability.
-2. Grand Halls Showcase: Interactive tabbed view comparing Hall A (Grand Royal Marquee - 1,200 capacity with 28ft ceilings and crystal chandeliers) and Hall B (Executive Crystal Hall - 500 capacity with 4K LED stage backdrop).
+2. Grand Halls Showcase: Interactive tabbed view comparing Hall A (Usman Grand Marquee - 1,200 capacity with 28ft ceilings and crystal chandeliers) and Hall B (Aesthetic Hall - 500 capacity with 4K LED stage backdrop).
 3. Culinary Menu & Package Customizer:
    - Silver Classic (Rs. 2,200/head), Gold Imperial (Rs. 3,200/head), Platinum Royal (Rs. 4,500/head) banquet packages.
    - Interactive Menu Customizer where users select starters, main courses (Mutton Dum Biryani, Desi Ghee Mutton Karahi), live BBQ stations (Seekh Kabab), desserts (Hot Gulab Jamun), and drinks to dynamically calculate per-head and total event cost in PKR.

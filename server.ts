@@ -72,7 +72,7 @@ function getGeminiAi() {
 
 // API Health Check
 app.get("/api/health", (_req, res) => {
-  res.json({ status: "ok", venue: "Usman Grand Marque, Faisalabad" });
+  res.json({ status: "ok", venue: "Usman Grand Marquee, Faisalabad" });
 });
 
 // AI Event Planner & Budget Estimator Endpoint
@@ -87,10 +87,10 @@ app.post("/api/estimate-event", async (req, res) => {
         success: true,
         isFallback: true,
         data: {
-          summary: `Professional planning summary for your ${eventType || 'wedding'} event at Usman Grand Marque with ${guestCount || 300} guests.`,
+          summary: `Professional planning summary for your ${eventType || 'wedding'} event at Usman Grand Marquee with ${guestCount || 300} guests.`,
           estimatedCostPkr: (guestCount || 300) * 3200,
           costPerHeadPkr: 3200,
-          recommendedHall: preferredHall || (guestCount > 600 ? "Grand Royal Marquee (Hall A)" : "Executive Crystal Hall (Hall B)"),
+          recommendedHall: preferredHall || (guestCount > 600 ? "Usman Grand Marquee (Hall A)" : "Aesthetic Hall (Hall B)"),
           suggestedMenu: [
             "Special Chicken Mutton Biryani",
             "Mutton Karahi (Desi Ghee)",
@@ -110,7 +110,7 @@ app.post("/api/estimate-event", async (req, res) => {
       });
     }
 
-    const prompt = `You are the master event planner for 'Usman Grand Marque', a top luxury wedding banquet hall located on Millat Road, Faisalabad, Pakistan.
+    const prompt = `You are the master event planner for 'Usman Grand Marquee', a top luxury wedding banquet hall located on Millat Road, Faisalabad, Pakistan.
     
     A client is asking for a detailed event plan and cost estimation.
     Event Type: ${eventType || 'Wedding / Baraat'}
@@ -122,10 +122,10 @@ app.post("/api/estimate-event", async (req, res) => {
 
     Provide a realistic, luxurious, and highly tailored event consultation response in JSON format matching this schema strictly:
     {
-      "summary": "Warm professional opening statement welcoming them to Usman Grand Marque and summarizing their event requirements.",
+      "summary": "Warm professional opening statement welcoming them to Usman Grand Marquee and summarizing their event requirements.",
       "estimatedCostPkr": number (total estimate in Pakistani Rupees, e.g. 960000),
       "costPerHeadPkr": number (price per guest in PKR, e.g. 3200),
-      "recommendedHall": "Hall A (Grand Royal Marquee)" or "Hall B (Executive Crystal Hall)",
+      "recommendedHall": "Hall A (Usman Grand Marquee)" or "Hall B (Aesthetic Hall)",
       "suggestedMenu": ["Item 1", "Item 2", "Item 3", "Item 4", "Item 5", "Item 6"],
       "decorTheme": "Descriptive aesthetic recommendation (e.g. Emerald & Gold Mughal Royale with White Rose Backdrop)",
       "proTips": ["Tip 1 regarding timing/Faisalabad weather/catering", "Tip 2", "Tip 3"]
@@ -151,10 +151,10 @@ app.post("/api/estimate-event", async (req, res) => {
       success: true,
       isFallback: true,
       data: {
-        summary: `Custom event estimate for ${req.body.eventType || 'Event'} at Usman Grand Marque, Millat Road, Faisalabad.`,
+        summary: `Custom event estimate for ${req.body.eventType || 'Event'} at Usman Grand Marquee, Millat Road, Faisalabad.`,
         estimatedCostPkr: guestCount * 3200,
         costPerHeadPkr: 3200,
-        recommendedHall: guestCount > 500 ? "Grand Royal Marquee (Hall A)" : "Executive Crystal Hall (Hall B)",
+        recommendedHall: guestCount > 500 ? "Usman Grand Marquee (Hall A)" : "Aesthetic Hall (Hall B)",
         suggestedMenu: [
           "Special Mutton Biryani / Chicken Pulao",
           "Mutton Karahi",
@@ -203,7 +203,7 @@ app.post("/api/submit-inquiry", (req, res) => {
 
   // Formulate pre-filled WhatsApp link for +92 325 7910222
   const whatsappMessage = encodeURIComponent(
-    `*Usman Grand Marque Booking Inquiry*\n\n` +
+    `*Usman Grand Marquee Booking Inquiry*\n\n` +
     `*Inquiry ID:* ${id}\n` +
     `*Name:* ${name}\n` +
     `*Phone:* ${phone}\n` +

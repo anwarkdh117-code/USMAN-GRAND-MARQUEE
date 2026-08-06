@@ -28,7 +28,7 @@ export const LocationSection: React.FC = () => {
             Prime Location & Access
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-slate-100">
-            Visit Usman Grand Marque in Faisalabad
+            Visit Usman Grand Marquee in Faisalabad
           </h2>
           <p className="text-slate-300 text-base">
             Conveniently situated on Millat Road with ample valet parking for up to 300 vehicles.
@@ -179,16 +179,16 @@ export const LocationSection: React.FC = () => {
             <div className="bg-slate-950/80 p-3 px-4 border-b border-white/10 flex items-center justify-between text-xs text-slate-300">
               <span className="flex items-center gap-2 font-medium">
                 <MapPin className="w-4 h-4 text-amber-400" />
-                Usman Grand Marque - Millat Road, Faisalabad
+                Usman Grand Marquee - Millat Road, Faisalabad
               </span>
               <span className="text-emerald-400 font-mono">31.4500° N, 73.0833° E</span>
             </div>
 
-            {/* Embedded Interactive Map iframe targeting Usman Grand Marque Millat Road Faisalabad */}
+            {/* Embedded Interactive Map iframe targeting Usman Grand Marquee Millat Road Faisalabad */}
             <div className="w-full flex-1 min-h-[380px] relative">
               <iframe
-                title="Usman Grand Marque Map Location"
-                src="https://maps.google.com/maps?q=Usman+Grand+Marque+Millat+Road+Faisalabad+Pakistan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                title="Usman Grand Marquee Map Location"
+                src="https://maps.google.com/maps?q=Usman+Grand+Marquee+Millat+Road+Faisalabad+Pakistan&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: '380px', filter: 'contrast(1.05) saturate(1.1)' }}
@@ -214,7 +214,7 @@ export const LocationSection: React.FC = () => {
               <HelpCircle className="w-6 h-6 text-amber-400" />
               Frequently Asked Questions
             </h3>
-            <p className="text-xs text-slate-400">Everything you need to know about booking at Usman Grand Marque.</p>
+            <p className="text-xs text-slate-400">Everything you need to know about booking at Usman Grand Marquee.</p>
           </div>
 
           <div className="space-y-3">

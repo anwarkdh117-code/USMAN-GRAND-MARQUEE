@@ -24,7 +24,7 @@ export const TestimonialsSection: React.FC = () => {
             What Our Honored Guests Say
           </h2>
           <p className="text-slate-300 text-base">
-            Real feedback from recent wedding receptions and events hosted at Usman Grand Marque, Faisalabad.
+            Real feedback from recent wedding receptions and events hosted at Usman Grand Marquee, Faisalabad.
           </p>
         </motion.div>
 

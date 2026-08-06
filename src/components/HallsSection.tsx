@@ -92,7 +92,7 @@ export const HallsSection: React.FC<HallsSectionProps> = ({ onSelectHallBooking 
               <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-6">
                 <div className="space-y-4">
                   <div className="text-amber-400 font-semibold text-xs tracking-widest uppercase">
-                    Usman Grand Marque Venue Option
+                    Usman Grand Marquee Venue Option
                   </div>
                   
                   <h3 className="font-serif text-2xl sm:text-3xl font-bold text-amber-200">
